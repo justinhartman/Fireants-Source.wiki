@@ -39,3 +39,9 @@ sudo port install db62
 make
 make deploy
 ```
+
+![20220530_235539](https://user-images.githubusercontent.com/717118/171071991-e888467e-8b53-43ef-b8ab-0b3ea42f1a15.png)
+
+![20220530_235621](https://user-images.githubusercontent.com/717118/171072000-0d280ad8-f895-4b40-b799-4f4c5f33f213.png)
+
+![20220530_235628](https://user-images.githubusercontent.com/717118/171072010-929262f5-763f-4340-9c01-8eb65a025f83.png)
